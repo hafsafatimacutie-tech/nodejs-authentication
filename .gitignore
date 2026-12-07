@@ -127,3 +127,7 @@ node_modules
 .env
 *.log
 core.[0-9]*
+node_modules
+.env
+*.log
+core.[0-9]*
